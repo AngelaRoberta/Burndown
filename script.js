@@ -164,7 +164,9 @@ function renderChart(sprint) {
 }
 
 function init() {
-  window.WEBCON_SPRINTS.forEach((sprint) => {
+  const availableSprints = window.WEBCON_SPRINTS.filter((sprint) => sprint.state !== "closed");
+
+  availableSprints.forEach((sprint) => {
     const option = document.createElement("option");
     option.value = sprint.id;
     option.textContent = sprint.name;
@@ -172,11 +174,11 @@ function init() {
   });
 
   sprintSelect.addEventListener("change", () => {
-    const sprint = window.WEBCON_SPRINTS.find((entry) => entry.id === sprintSelect.value);
+    const sprint = availableSprints.find((entry) => entry.id === sprintSelect.value);
     renderChart(sprint);
   });
 
-  renderChart(window.WEBCON_SPRINTS[0]);
+  renderChart(availableSprints[0]);
 }
 
 init();

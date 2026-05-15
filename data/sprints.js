@@ -2,6 +2,7 @@ window.WEBCON_SPRINTS = [
   {
     id: "34516",
     name: "Webcon Japan 162 - 6 May",
+    state: "active",
     start: "2026-05-06T16:10:35.591Z",
     end: "2026-05-20T07:00:00.000Z",
     issues: [
@@ -46,17 +47,40 @@ window.WEBCON_SPRINTS = [
     ]
   },
   {
-    id: "custom-rule-demo",
-    name: "Custom Rule Demo",
-    start: "2026-05-06T16:10:35.591Z",
-    end: "2026-05-20T07:00:00.000Z",
+    id: "34514",
+    name: "Webcon Hawaii 160 - 8 Apr",
+    state: "active",
+    start: "2026-04-08T16:05:59.380Z",
+    end: "2026-04-22T16:00:00.000Z",
     issues: [
-      { key: "DEMO-1", summary: "B.Lite| Verified Stage counts as complete", points: 8, status: "Verified Stage", statusChangedAt: "2026-05-09T18:00:00.000Z" },
-      { key: "DEMO-2", summary: "B.Lite| Closed card", points: 5, status: "Closed", completedAt: "2026-05-11T18:00:00.000Z" },
-      { key: "DEMO-3", summary: "Standard Verified Stage does not count", points: 3, status: "Verified Stage", statusChangedAt: "2026-05-12T18:00:00.000Z" },
-      { key: "DEMO-4", summary: "B.Lite| Verified Test counts as complete", points: 3, status: "Verified Test", statusChangedAt: "2026-05-14T18:00:00.000Z" },
-      { key: "DEMO-5", summary: "B.Lite| In progress card", points: 5, status: "In Test" },
-      { key: "DEMO-6", summary: "Standard Verified Test does not count", points: 2, status: "Verified Test", statusChangedAt: "2026-05-15T18:00:00.000Z" }
+      { key: "WEBCON-3593", summary: "Move Preview off DOZR", points: 3, status: "Closed", completedAt: "2026-04-17T16:26:51.046Z" },
+      { key: "WEBCON-4135", summary: "Security Issues: VIT0848075", points: 3, status: "Closed", completedAt: "2026-04-17T15:10:50.724Z" },
+      { key: "WEBCON-4348", summary: "B. Lite| Client-Side Validation Not Triggering For Form fields", points: 3, status: "Closed", completedAt: "2026-05-07T03:02:07.080Z" },
+      { key: "WEBCON-4435", summary: "IPS| VERIFICATION: Quorum of Seventy Filter missing hyperlinks for most non-eng entries", points: 3, status: "Closed", completedAt: "2026-04-16T16:04:46.887Z" },
+      { key: "WEBCON-4445", summary: "Accessibility - Cannot access drawer content with the keyboard", points: 3, status: "Closed", completedAt: "2026-05-01T17:21:40.074Z" },
+      { key: "WEBCON-4607", summary: "B.Lite| Form Hero New Style Options", points: 3, status: "Closed", completedAt: "2026-05-07T02:58:38.254Z" },
+      { key: "WEBCON-4615", summary: "Endchannel-ws: Migrate Temples mapx Endpoint", points: 3, status: "Closed", completedAt: "2026-04-22T18:17:39.877Z" },
+      { key: "WEBCON-4623", summary: "B.Lite| Add Title, Caption and Credit to Enhanced Media Gallery", points: 6, status: "Closed", completedAt: "2026-05-07T02:35:36.955Z" },
+      { key: "WEBCON-4644", summary: "B.Lite| Split View Form Image Not Adjusting To Height of Form - SAFARI", points: 3, status: "Verified Test", statusChangedAt: "2026-05-05T23:01:26.692Z" },
+      { key: "WEBCON-4686", summary: "B.Lite| Performance - Loading Appropriate Sized Images", points: 1, status: "Closed", completedAt: "2026-04-15T20:09:28.409Z" },
+      { key: "WEBCON-4706", summary: "B.Lite| Inline Quote List Carousel Action When Not Needed", points: 4, status: "Closed", completedAt: "2026-04-22T19:35:32.234Z" },
+      { key: "WEBCON-4708", summary: "B.Lite| Links Causing Carriage Returns on Video Module Credit field", points: 2, status: "Closed", completedAt: "2026-04-22T19:37:17.157Z" },
+      { key: "WEBCON-4710", summary: "B.Lite| Add Spinner to Form Submission", points: 3, status: "Closed", completedAt: "2026-05-07T03:02:49.509Z" },
+      { key: "WEBCON-4722", summary: "b.lite |Temple detail FE: temple Info box services", points: 4, status: "Closed", completedAt: "2026-05-07T23:20:13.299Z" },
+      { key: "WEBCON-4730", summary: "B.Lite| Missionary Form Spacing Issues", points: 3, status: "Closed", completedAt: "2026-05-07T01:36:55.683Z" },
+      { key: "WEBCON-4731", summary: "B.Lite| Missionary Phone Number Country Field to use 2 digit Country Code", points: 3, status: "Closed", completedAt: "2026-04-22T19:38:25.051Z" },
+      { key: "WEBCON-4732", summary: "B.Lite| Media Share Icon bugs", points: 4, status: "Verified Stage", statusChangedAt: "2026-04-22T17:42:24.429Z" },
+      { key: "WEBCON-4745", summary: "B.Lite| Search filter UI improve interaction", points: 5, status: "Closed", completedAt: "2026-04-08T15:11:46.349Z" },
+      { key: "WEBCON-4751", summary: "B.Lite| Change Height of Form Fields on Missionary Standard Form", points: 3, status: "Closed", completedAt: "2026-05-07T02:38:37.583Z" },
+      { key: "WEBCON-4771", summary: "IPS: Language selector Similar to Homepage| this page is also available in....", points: 7, status: "Closed", completedAt: "2026-04-23T02:04:25.171Z" },
+      { key: "WEBCON-4784", summary: "Add Functionality to Hold Parameter for Hosted Guest Invitation Link", points: 4, status: "Closed", completedAt: "2026-04-29T15:29:35.261Z" },
+      { key: "WEBCON-4792", summary: "Fix pipeline issues with new NPM vulnerability guardrail", points: 10, status: "Closed", completedAt: "2026-04-23T02:07:14.538Z" },
+      { key: "WEBCON-4796", summary: "DaPR: VIP Hosting Create Visit Fails", points: 6, status: "Closed", completedAt: "2026-04-23T02:07:31.842Z" },
+      { key: "WEBCON-4797", summary: "DaPR: add tags to TF resources and modules", points: 3, status: "Closed", completedAt: "2026-04-23T02:07:49.857Z" },
+      { key: "WEBCON-4798", summary: "DaPR: VIP Hosting Create Invitation Fails", points: 6, status: "Closed", completedAt: "2026-04-22T20:37:39.969Z" },
+      { key: "WEBCON-4815", summary: "Security Issues: IPT0116074", points: 6, status: "New" },
+      { key: "WEBCON-4843", summary: "CLONE - Fix pipeline issues with new NPM vulnerability guardrail My Home", points: 10, status: "New" },
+      { key: "WEBCON-4844", summary: "CLONE - Fix pipeline issues with new NPM vulnerability guardrail Homepage", points: 10, status: "Closed", completedAt: "2026-04-22T22:04:46.136Z" }
     ]
   }
 ];
