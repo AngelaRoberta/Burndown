@@ -1,4 +1,5 @@
 const DONE_STATUSES = new Set(["Closed", "Done", "Resolved"]);
+const BLITE_DONE_STATUSES = new Set(["Verified Test", "Verified Stage"]);
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 
 const sprintSelect = document.querySelector("#sprint-select");
@@ -15,8 +16,8 @@ function isBLite(issue) {
 
 function completionDate(issue) {
   if (DONE_STATUSES.has(issue.status)) return issue.completedAt || issue.statusChangedAt;
-  if (isBLite(issue) && issue.status === "Verified Stage") {
-    return issue.statusChangedAt || issue.completedAt;
+  if (isBLite(issue) && BLITE_DONE_STATUSES.has(issue.status)) {
+    return issue.statusChangedAt || issue.completedAt || new Date().toISOString();
   }
   return null;
 }
@@ -88,7 +89,9 @@ function areaFrom(points, box) {
 function renderChart(sprint) {
   const series = calculateSeries(sprint);
   const total = sprint.issues.reduce((sum, issue) => sum + Number(issue.points || 0), 0);
-  const customIssues = sprint.issues.filter((issue) => isBLite(issue) && issue.status === "Verified Stage");
+  const customIssues = sprint.issues.filter(
+    (issue) => isBLite(issue) && BLITE_DONE_STATUSES.has(issue.status)
+  );
   const complete = sprint.issues.reduce((sum, issue) => {
     return completionDate(issue) ? sum + Number(issue.points || 0) : sum;
   }, 0);
@@ -119,7 +122,7 @@ function renderChart(sprint) {
   chart.setAttribute("viewBox", `0 0 ${width} ${height}`);
   chart.innerHTML = `
     <title id="chart-title">${sprint.name} burndown</title>
-    <desc id="chart-desc">Remaining story points over time with a custom B.Lite Verified Stage completion rule.</desc>
+    <desc id="chart-desc">Remaining story points over time with a custom B.Lite Verified Test and Verified Stage completion rule.</desc>
     <rect x="0" y="0" width="${width}" height="${height}" fill="rgba(4, 18, 9, 0.2)" />
     ${yTicks
       .map((tick) => {

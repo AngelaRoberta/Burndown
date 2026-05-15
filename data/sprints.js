@@ -8,7 +8,7 @@ window.WEBCON_SPRINTS = [
       { key: "WEBCON-3828", summary: "B.Lite| Carousel List A: hidden controls", points: 2, status: "Ready for Test" },
       { key: "WEBCON-4343", summary: "SPIKE: B.Lite| Ensure breadcrumbs do not contain trailing slash version of URLs", points: 3, status: "Closed", completedAt: "2026-05-13T23:16:06.071Z" },
       { key: "WEBCON-4551", summary: "B. Lite| Temple detail FE: Email form in temple Info box", points: 10, status: "In Dev" },
-      { key: "WEBCON-4676", summary: "B.Lite| Add Category as Pretitle on Card List", points: 3, status: "Verified Test" },
+      { key: "WEBCON-4676", summary: "B.Lite| Add Category as Pretitle on Card List", points: 3, status: "Verified Test", statusChangedAt: "2026-05-11T15:34:50.544Z" },
       { key: "WEBCON-4683", summary: "Info Box Placement on Mobile Viewports", points: 3, status: "Verified Test" },
       { key: "WEBCON-4688", summary: "IPS filter component restore UI changes", points: 3, status: "In Dev" },
       { key: "WEBCON-4713", summary: "B.Lite| Button Accessibility Issues - Text", points: 5, status: "Code Review" },
@@ -16,12 +16,12 @@ window.WEBCON_SPRINTS = [
       { key: "WEBCON-4715", summary: "B.Lite| Button Accessibility Issues - Everything Else", points: 3, status: "Ready for Test" },
       { key: "WEBCON-4716", summary: "B.Lite| Standard List G Spacing & Font Issues", points: 3, status: "Ready for Test" },
       { key: "WEBCON-4741", summary: "B.Lite| Custom Search Component - Front End", points: 7, status: "In Test" },
-      { key: "WEBCON-4753", summary: "B.Lite| New Tag Component- Back End", points: 4, status: "Verified Test" },
+      { key: "WEBCON-4753", summary: "B.Lite| New Tag Component- Back End", points: 4, status: "Verified Test", statusChangedAt: "2026-05-11T15:34:21.263Z" },
       { key: "WEBCON-4775", summary: "B.Lite| List Promos Not Honoring Link Style Templates", points: 3, status: "In Dev" },
       { key: "WEBCON-4776", summary: "B.Lite| Inline Links in RTE need to line break in the middle of the link", points: 3, status: "In Test" },
       { key: "WEBCON-4778", summary: "Inspiration feed filters are missing filter values", points: 7, status: "In Dev" },
       { key: "WEBCON-4800", summary: "B.Lite| Video Module Make Component Width a Max Width", points: 4, status: "In Dev" },
-      { key: "WEBCON-4801", summary: "B.Lite| MS Address Verification - Allowing Bad Address to be Submitted", points: 4, status: "Verified Test" },
+      { key: "WEBCON-4801", summary: "B.Lite| MS Address Verification - Allowing Bad Address to be Submitted", points: 4, status: "Verified Test", statusChangedAt: "2026-05-07T03:20:39.321Z" },
       { key: "WEBCON-4811", summary: "B.Lite| Add Social Accounts to the Event Infobox", points: 4, status: "Code Review" },
       { key: "WEBCON-4822", summary: "DaPR: Scrap Auth0", points: 11, status: "Verified Test" },
       { key: "WEBCON-4842", summary: "SPIKE: Research Personalization Slowness", points: 5, status: "Code Review" },
@@ -54,9 +54,9 @@ window.WEBCON_SPRINTS = [
       { key: "DEMO-1", summary: "B.Lite| Verified Stage counts as complete", points: 8, status: "Verified Stage", statusChangedAt: "2026-05-09T18:00:00.000Z" },
       { key: "DEMO-2", summary: "B.Lite| Closed card", points: 5, status: "Closed", completedAt: "2026-05-11T18:00:00.000Z" },
       { key: "DEMO-3", summary: "Standard Verified Stage does not count", points: 3, status: "Verified Stage", statusChangedAt: "2026-05-12T18:00:00.000Z" },
-      { key: "DEMO-4", summary: "Standard complete card", points: 3, status: "Closed", completedAt: "2026-05-14T18:00:00.000Z" },
+      { key: "DEMO-4", summary: "B.Lite| Verified Test counts as complete", points: 3, status: "Verified Test", statusChangedAt: "2026-05-14T18:00:00.000Z" },
       { key: "DEMO-5", summary: "B.Lite| In progress card", points: 5, status: "In Test" },
-      { key: "DEMO-6", summary: "Backlog card", points: 2, status: "Ready for Dev" }
+      { key: "DEMO-6", summary: "Standard Verified Test does not count", points: 2, status: "Verified Test", statusChangedAt: "2026-05-15T18:00:00.000Z" }
     ]
   }
 ];

@@ -24,16 +24,16 @@ An issue is complete when either condition is true:
 statusCategory = Done
 ```
 
-2. The card is a `B.Lite` card and is in `Verified Stage`:
+2. The card is a `B.Lite` card and is in `Verified Test` or `Verified Stage`:
 
 ```jql
-summary ~ "B.Lite" AND status = "Verified Stage"
+summary ~ "B.Lite" AND status in ("Verified Test", "Verified Stage")
 ```
 
 Combined complete condition:
 
 ```jql
-statusCategory = Done OR (summary ~ "B.Lite" AND status = "Verified Stage")
+statusCategory = Done OR (summary ~ "B.Lite" AND status in ("Verified Test", "Verified Stage"))
 ```
 
 ## Current Sprint Query
@@ -49,7 +49,7 @@ Completed cards for the custom burndown:
 ```jql
 project = WEBCON
 AND sprint = 34516
-AND (statusCategory = Done OR (summary ~ "B.Lite" AND status = "Verified Stage"))
+AND (statusCategory = Done OR (summary ~ "B.Lite" AND status in ("Verified Test", "Verified Stage")))
 ORDER BY key ASC
 ```
 
@@ -60,7 +60,7 @@ For each issue:
 - `points = customfield_10039 || 0`
 - `isBLite = summary.includes("B.Lite")`
 - `isStandardDone = status.statusCategory.key === "done"`
-- `isCustomDone = isStandardDone || (isBLite && status.name === "Verified Stage")`
+- `isCustomDone = isStandardDone || (isBLite && ["Verified Test", "Verified Stage"].includes(status.name))`
 - `completeDate = resolutiondate || statuscategorychangedate`
 
 For each day in the sprint:
@@ -73,4 +73,4 @@ remainingPoints =
 
 ## Notes
 
-Jira's native burndown report likely will not support this conditional rule directly because `Verified Stage` is still categorized as `In Progress`. This custom logic needs to live in a dashboard gadget, spreadsheet/report export, eazyBI-style report, or a small custom chart.
+Jira's native burndown report likely will not support this conditional rule directly because `Verified Test` and `Verified Stage` are still categorized as `In Progress`. This custom logic needs to live in a dashboard gadget, spreadsheet/report export, eazyBI-style report, or a small custom chart.

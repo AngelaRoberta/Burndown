@@ -16,7 +16,7 @@ Cards count as complete when either condition is true:
 
 ```text
 status is Closed/Done/Resolved
-OR summary contains B.Lite and status is Verified Stage
+OR summary contains B.Lite and status is Verified Test or Verified Stage
 ```
 
 ## GitHub Pages
