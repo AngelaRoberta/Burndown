@@ -1,0 +1,62 @@
+window.WEBCON_SPRINTS = [
+  {
+    id: "34516",
+    name: "Webcon Japan 162 - 6 May",
+    start: "2026-05-06T16:10:35.591Z",
+    end: "2026-05-20T07:00:00.000Z",
+    issues: [
+      { key: "WEBCON-3828", summary: "B.Lite| Carousel List A: hidden controls", points: 2, status: "Ready for Test" },
+      { key: "WEBCON-4343", summary: "SPIKE: B.Lite| Ensure breadcrumbs do not contain trailing slash version of URLs", points: 3, status: "Closed", completedAt: "2026-05-13T23:16:06.071Z" },
+      { key: "WEBCON-4551", summary: "B. Lite| Temple detail FE: Email form in temple Info box", points: 10, status: "In Dev" },
+      { key: "WEBCON-4676", summary: "B.Lite| Add Category as Pretitle on Card List", points: 3, status: "Verified Test" },
+      { key: "WEBCON-4683", summary: "Info Box Placement on Mobile Viewports", points: 3, status: "Verified Test" },
+      { key: "WEBCON-4688", summary: "IPS filter component restore UI changes", points: 3, status: "In Dev" },
+      { key: "WEBCON-4713", summary: "B.Lite| Button Accessibility Issues - Text", points: 5, status: "Code Review" },
+      { key: "WEBCON-4714", summary: "B.Lite| Button Accessibility Issues - Keyboard", points: 3, status: "In Test" },
+      { key: "WEBCON-4715", summary: "B.Lite| Button Accessibility Issues - Everything Else", points: 3, status: "Ready for Test" },
+      { key: "WEBCON-4716", summary: "B.Lite| Standard List G Spacing & Font Issues", points: 3, status: "Ready for Test" },
+      { key: "WEBCON-4741", summary: "B.Lite| Custom Search Component - Front End", points: 7, status: "In Test" },
+      { key: "WEBCON-4753", summary: "B.Lite| New Tag Component- Back End", points: 4, status: "Verified Test" },
+      { key: "WEBCON-4775", summary: "B.Lite| List Promos Not Honoring Link Style Templates", points: 3, status: "In Dev" },
+      { key: "WEBCON-4776", summary: "B.Lite| Inline Links in RTE need to line break in the middle of the link", points: 3, status: "In Test" },
+      { key: "WEBCON-4778", summary: "Inspiration feed filters are missing filter values", points: 7, status: "In Dev" },
+      { key: "WEBCON-4800", summary: "B.Lite| Video Module Make Component Width a Max Width", points: 4, status: "In Dev" },
+      { key: "WEBCON-4801", summary: "B.Lite| MS Address Verification - Allowing Bad Address to be Submitted", points: 4, status: "Verified Test" },
+      { key: "WEBCON-4811", summary: "B.Lite| Add Social Accounts to the Event Infobox", points: 4, status: "Code Review" },
+      { key: "WEBCON-4822", summary: "DaPR: Scrap Auth0", points: 11, status: "Verified Test" },
+      { key: "WEBCON-4842", summary: "SPIKE: Research Personalization Slowness", points: 5, status: "Code Review" },
+      { key: "WEBCON-4846", summary: "B.Lite| Temple detail FE: temple Info box services distribution center", points: 4, status: "In Test" },
+      { key: "WEBCON-4849", summary: "Homepage Target Server-Side Deployment 1", points: 5, status: "Verified Test" },
+      { key: "WEBCON-4852", summary: "B.Lite| Enhanced Media Gallery Not Displaying Videos Correctly.", points: 4, status: "In Dev" },
+      { key: "WEBCON-4857", summary: "B.Lite| endchannel-ws - temple detail: alert box color logic", points: 4, status: "In Test" },
+      { key: "WEBCON-4859", summary: "DaPR: Update pipeline and bastion script", points: 1, status: "Closed", completedAt: "2026-05-11T21:19:26.465Z" },
+      { key: "WEBCON-4861", summary: "B.Lite| Leaving Church Website Message - Redo without the default setting", points: 3, status: "Ready for Test" },
+      { key: "WEBCON-4864", summary: "B.Lite| Video Module Analytics", points: 5, status: "Ready for Test" },
+      { key: "WEBCON-4865", summary: "B.Lite| New Single Track Audio Player", points: 10, status: "In Test" },
+      { key: "WEBCON-4868", summary: "B.Lite| Temple detail page UI polish from UX feedback", points: 3, status: "Ready for Test" },
+      { key: "WEBCON-4869", summary: "Temple list UI polish from UX feedback", points: 3, status: "Verified Test" },
+      { key: "WEBCON-4871", summary: "DaPR: Fix Pipeline warnings", points: 3, status: "Closed", completedAt: "2026-05-11T21:19:43.511Z" },
+      { key: "WEBCON-4872", summary: "Temple List pg: My Temple Widget missing or empty-Web Service", points: 3, status: "Verified Test" },
+      { key: "WEBCON-4874", summary: "PR Checkup - Japan", points: 3, status: "Ready for Dev" },
+      { key: "WEBCON-4895", summary: "Fix other dozr-services relying on old security stuff", points: 10, status: "Closed", completedAt: "2026-05-12T00:24:49.597Z" },
+      { key: "WEBCON-4924", summary: "Institute defaults for Dashboard when preferences or profile don't load", points: 7, status: "In Test" },
+      { key: "WEBCON-4925", summary: "Spotlight Page Split Hero Light Rays On Wrong Side of Image", points: 3, status: "Closed", completedAt: "2026-05-13T23:13:19.888Z" },
+      { key: "WEBCON-4930", summary: "Cleanup My Home Errors A", points: 4, status: "In Dev" },
+      { key: "WEBCON-4933", summary: "ZHS content not rendering", points: 2, status: "Verified Stage", statusChangedAt: "2026-05-14T20:13:40.132Z" }
+    ]
+  },
+  {
+    id: "custom-rule-demo",
+    name: "Custom Rule Demo",
+    start: "2026-05-06T16:10:35.591Z",
+    end: "2026-05-20T07:00:00.000Z",
+    issues: [
+      { key: "DEMO-1", summary: "B.Lite| Verified Stage counts as complete", points: 8, status: "Verified Stage", statusChangedAt: "2026-05-09T18:00:00.000Z" },
+      { key: "DEMO-2", summary: "B.Lite| Closed card", points: 5, status: "Closed", completedAt: "2026-05-11T18:00:00.000Z" },
+      { key: "DEMO-3", summary: "Standard Verified Stage does not count", points: 3, status: "Verified Stage", statusChangedAt: "2026-05-12T18:00:00.000Z" },
+      { key: "DEMO-4", summary: "Standard complete card", points: 3, status: "Closed", completedAt: "2026-05-14T18:00:00.000Z" },
+      { key: "DEMO-5", summary: "B.Lite| In progress card", points: 5, status: "In Test" },
+      { key: "DEMO-6", summary: "Backlog card", points: 2, status: "Ready for Dev" }
+    ]
+  }
+];

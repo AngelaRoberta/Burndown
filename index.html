@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WEBCON Burndown</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="chart-panel" aria-labelledby="page-title">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">WEBCON</p>
+            <h1 id="page-title">Custom Burndown</h1>
+          </div>
+          <label class="sprint-picker">
+            <span>Sprint</span>
+            <select id="sprint-select" aria-label="Sprint"></select>
+          </label>
+        </header>
+
+        <div class="summary-grid" aria-label="Sprint summary">
+          <div class="metric">
+            <span>Total</span>
+            <strong id="total-points">0</strong>
+          </div>
+          <div class="metric">
+            <span>Remaining</span>
+            <strong id="remaining-points">0</strong>
+          </div>
+          <div class="metric">
+            <span>Complete</span>
+            <strong id="complete-points">0</strong>
+          </div>
+          <div class="metric">
+            <span>B.Lite Rule</span>
+            <strong id="custom-count">0</strong>
+          </div>
+        </div>
+
+        <section class="chart-frame" aria-label="Burndown chart">
+          <svg id="burndown-chart" role="img" aria-labelledby="chart-title chart-desc"></svg>
+        </section>
+
+        <footer class="details">
+          <span id="sprint-range"></span>
+          <span id="issue-count"></span>
+          <span>Done + B.Lite Verified Stage</span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="data/sprints.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
